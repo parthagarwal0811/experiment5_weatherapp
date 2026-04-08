@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4facfe;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #4facfe;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#suggestions {
+    list-style: none;
+    margin-top: 5px;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+#suggestions li {
+    padding: 10px;
+    cursor: pointer;
+    text-align: left;
+}
+
+#suggestions li:hover {
+    background: #f0f0f0;
+}
+
+button:hover {
+    background: #007bff;
+}
+
+.result-box {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+}
+
+.weather-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
