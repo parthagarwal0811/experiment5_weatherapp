@@ -6,26 +6,29 @@
     <title>Weather App</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <div class="container">
-        <h1>Weather App</h1>
 
-        <div class="search-box">
-    <input 
-        type="text" 
-        id="city" 
-        placeholder="Enter city name..."
-        oninput="getSuggestions()"
-    >
-    <button onclick="getWeather()">Search</button>
+<div class="container">
+    <h1>🌦 Weather App</h1>
+
+    <div class="top-bar">
+        <input 
+            type="text" 
+            id="city" 
+            placeholder="Enter city..."
+            oninput="getSuggestions()"
+        >
+        <button onclick="getWeather()">🔍</button>
+        <button onclick="getLocationWeather()">📍</button>
     </div>
 
-        <div id="result" class="result-box"></div>
-    </div> 
+    <ul id="suggestions"></ul>
 
-<ul id="suggestions"></ul>
+    <!-- Weather Card -->
+    <div id="result" class="weather-card hidden"></div>
 
-    <script src="script.js"></script>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
