@@ -1,91 +1,107 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-
 body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
     height: 100vh;
-    background: linear-gradient(135deg, #4facfe, #00f2fe);
+
+    /* Gradient */
+    background: linear-gradient(-45deg, #83c1f7, #54ebf3, #88eaa8, #ead779);
+    background-size: 400% 400%;
+
+    /* Animation */
+    animation: gradientMove 12s ease infinite;
+
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Container */
 .container {
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    width: 320px;
+    width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
     text-align: center;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
 }
 
-h1 {
-    margin-bottom: 20px;
-    color: #333;
-}
-
-.search-box {
+/* Top bar */
+.top-bar {
     display: flex;
-    gap: 10px;
+    gap: 8px;
 }
 
 input {
     flex: 1;
     padding: 10px;
-    border-radius: 8px;
-    border: 1px solid #ccc;
-    outline: none;
-}
-
-input:focus {
-    border-color: #4facfe;
+    border-radius: 10px;
+    border: none;
 }
 
 button {
-    padding: 10px 15px;
+    padding: 10px;
     border: none;
-    border-radius: 8px;
-    background: #4facfe;
+    border-radius: 10px;
+    background: #007bff;
     color: white;
     cursor: pointer;
-    transition: 0.3s;
 }
 
+button:hover {
+    background: #0056b3;
+}
+
+/* Suggestions */
 #suggestions {
     list-style: none;
     margin-top: 5px;
     padding: 0;
-    max-height: 150px;
-    overflow-y: auto;
-    border-radius: 8px;
-    background: white;
-    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
 }
 
 #suggestions li {
-    padding: 10px;
+    background: white;
+    margin: 3px 0;
+    padding: 8px;
+    border-radius: 8px;
     cursor: pointer;
-    text-align: left;
 }
 
-#suggestions li:hover {
-    background: #f0f0f0;
-}
-
-button:hover {
-    background: #007bff;
-}
-
-.result-box {
+/* Weather Card */
+.weather-card {
     margin-top: 20px;
-    font-size: 18px;
+    padding: 20px;
+    border-radius: 15px;
+    background: white;
     color: #333;
 }
 
-.weather-icon {
-    font-size: 40px;
-    margin-bottom: 10px;
+.hidden {
+    display: none;
+}
+
+/* Grid info */
+.weather-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.box {
+    background: #f1f1f1;
+    padding: 10px;
+    border-radius: 10px;
 }
